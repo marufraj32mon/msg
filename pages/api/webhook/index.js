@@ -89,3 +89,5 @@ export default async function handler(req, res) {
 
   return res.status(405).send("Method not allowed");
 }
+console.log("Query:", req.query);
+console.log("VERIFY_TOKEN:", process.env.WEBHOOK_VERIFY_TOKEN);
